@@ -16,11 +16,9 @@ banner:
 
 # Charité - Klinik für Neonatologie 
 
-## Unsere Tätigkeiten im Projekt
+Auf den vier Neugeborenenstationen der Charité werden jährlich ca. 1500 Früh- und Neugeborene versorgt. In klinischen Alltag werden Transmissionsgeschehen (Übertragungen von Bakterien) bereits routinemäßig und detailliert überwacht, um unsere Patient:innen bestmöglich zu schützen. 
 
-Auf den vier Neugeborenenstationen der Charité werden jährlich ca. 1500 Früh- und Neugeborene versorgt. In klinischen Alltag werden Transmissionsgeschehen (Übertragungen von Bakterien) bereits routinemäßig und detailliert überwacht, um unsere Patient*\*innen bestmöglich zu schützen. 
-
-Im Rahmen des gemeinschaftlichen Forschungsprojektes nAIonate dienen die routinemäßig entnommenen Abstrichproben unserer Patient*\*innen sowie deren klinische und laborchemische Daten als Grundlage für die Entwicklung von Vorhersagemodellen zur frühen Identifikation von Transmissionsclustern. Unsere klinische Expertise unterstützt das Projekt in der Auswahl und Interpretation der erhobenen Daten, die zur Entwicklung KI-generierter Vorhersagemodelle genutzt werden. Durch die Nutzung von Synergien aus klinischer Erfahrung, modernen Genomsequenziertechniken und dem gezielten Einsatz von künstlicher Intelligenz, möchten wir einen innovativen Beitrag zur weiteren Senkung der Risiken für unsere kleinsten Patient*innen leisten. 
+Im Rahmen des gemeinschaftlichen Forschungsprojektes nAIonate dienen die routinemäßig entnommenen Abstrichproben unserer Patient:innen sowie deren klinische und laborchemische Daten als Grundlage für die Entwicklung von Vorhersagemodellen zur frühen Identifikation von Transmissionsclustern. Unsere klinische Expertise unterstützt das Projekt in der Auswahl und Interpretation der erhobenen Daten, die zur Entwicklung KI-generierter Vorhersagemodelle genutzt werden. Durch die Nutzung von Synergien aus klinischer Erfahrung, modernen Genomsequenziertechniken und dem gezielten Einsatz von künstlicher Intelligenz, möchten wir einen innovativen Beitrag zur weiteren Senkung der Risiken für unsere kleinsten Patient:innen leisten. 
 
 
 </div>
