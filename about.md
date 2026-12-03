@@ -52,9 +52,6 @@ Dr. Janine Altmüller, Berlin Institute of Health, BIH Core Unit Genomics Techno
 
 <figure style="text-align: center; margin: 2rem auto;">
   <img src="/assets/images/nAIonate_team.jpg" alt="Gruppenfoto des nAIonate-Projektteams" style="max-width: 100%; height: auto; border-radius: 8px;" />
-  <figcaption style="margin-top: 0.5rem; font-size: 0.9rem; color: #555;">
-    Das nAIonate-Projektteam
-  </figcaption>
 </figure>
 
 </div>
@@ -100,8 +97,5 @@ Dr. Janine Altmüller, Berlin Institute of Health, BIH Core Unit Genomics Techno
 
 <figure style="text-align: center; margin: 2rem auto;">
   <img src="/assets/images/nAIonate_team.jpg" alt="Gruppenfoto des nAIonate-Projektteams" style="max-width: 100%; height: auto; border-radius: 8px;" />
-  <figcaption style="margin-top: 0.5rem; font-size: 0.9rem; color: #555;">
-   The nAIonate team
-  </figcaption>
 </figure>
 </div>
